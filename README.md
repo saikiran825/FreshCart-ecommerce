@@ -90,7 +90,6 @@ Or run it using **VS Code Live Server**.
 
 **Karri Sai Kiran**
 
-- Graphic Designer
 - BCA Student
 - Frontend Web Developer
 
